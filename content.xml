@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>2026051022142810D5TY</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>2026051022142858HQS8</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Explorando el vecindario cósmico</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>CDD-B2/SdA/Eva Martínez</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1778439393664</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Título y descripción</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Título y descripción</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>Título y descripción</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odePageId>
+      <odeBlockId>block-1778435914713-fsj3f5snq</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odePageId>
+          <odeBlockId>block-1778435914713-fsj3f5snq</odeBlockId>
+          <odeIdeviceId>idevice-1778435914710-kjpqzuqbn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>Título</strong>: <em>Explorando el vecindario cósmico</em></li>
+<li><strong>Etapa educativa y nivel</strong>: Educación Secundaria Obligatoria, 4º curso.</li>
+<li><strong>Materia</strong>: Biología y Geología</li>
+<li><strong>Agrupamientos y organización espacial</strong>:
+<ul>
+<li>Agrupamiento individual: para la fase de investigación inicial y la creación de la infografía interactiva.</li>
+<li>Pequeño grupo (tríos): para la redacción del guion y grabación del podcast.</li>
+<li>Gran grupo: Para la sesión final de escucha y resolución del cuestionario colaborativo.</li>
+</ul>
+</li>
+<li><strong>Espacio</strong>: aula ordinaria (uso de dispositivos móviles o portátiles) y aula de informática.</li>
+<li><strong>Temporalización</strong>: la situación de aprendizaje se desarrollará en 5 sesiones de 50 minutos:
+<ul>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Sesión 1-2: presentación de la SdA, reparto aleatorio de los planetas y grupos, </span><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">investigación individual sobre el planeta asignado, y diseño de la infografía interactiva en Canva.</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Sesión 3: aprendizaje cooperativo: puesta en común de información y redacción del guion del podcast. Definición de roles dentro del grupo: secretario, guionista, presentador...</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Sesión 4: Grabación y edición del podcast. Envío de las 3 preguntas clave al docente.</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Sesión 5: Gala de escucha: audición de los podcast y realización del cuestionario de manera individual.</span></li>
+</ul>
+</li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);"><strong>Productos</strong>:</span>
+<ul>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Infografía interactiva: Cada alumno debe elaborar una infografía sobre un planeta asignado utilizando Canva. Debe incluir datos físicos, composición, posición en el sistema solar y, al menos, un elemento interactivo (enlaces a vídeos, etiquetas emergentes, audios...).</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Podcast planetario: En grupos de tres, se grabará un episodio de podcast de mínimo 1 minuto y máximo 5 minutos. El contenido debe ser divulgativo y original. Se entregará junto a tres preguntas de opción múltiple cuya respuesta se encuentre exclusivamente en el audio.</span></li>
+</ul>
+</li>
+<li><strong><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Herramientas tecnológicas y recursos:</span></strong><br />
+<ul>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Solar System Scope como fuente primaria de datos</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Canva para diseño gráfico</span></li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Herramientas de grabación como Audacity o aplicaciones de dispositivos móviles.</span></li>
+</ul>
+</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778435914710-kjpqzuqbn","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<ul>\n<li><strong>Título</strong>: <em>Explorando el vecindario cósmico</em></li>\n<li><strong>Etapa educativa y nivel</strong>: Educación Secundaria Obligatoria, 4º curso.</li>\n<li><strong>Materia</strong>: Biología y Geología</li>\n<li><strong>Agrupamientos y organización espacial</strong>:\n<ul>\n<li>Agrupamiento individual: para la fase de investigación inicial y la creación de la infografía interactiva.</li>\n<li>Pequeño grupo (tríos): para la redacción del guion y grabación del podcast.</li>\n<li>Gran grupo: Para la sesión final de escucha y resolución del cuestionario colaborativo.</li>\n</ul>\n</li>\n<li><strong>Espacio</strong>: aula ordinaria (uso de dispositivos móviles o portátiles) y aula de informática.</li>\n<li><strong>Temporalización</strong>: la situación de aprendizaje se desarrollará en 5 sesiones de 50 minutos:\n<ul>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Sesión 1-2: presentación de la SdA, reparto aleatorio de los planetas y grupos, </span><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">investigación individual sobre el planeta asignado, y diseño de la infografía interactiva en Canva.</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Sesión 3: aprendizaje cooperativo: puesta en común de información y redacción del guion del podcast. Definición de roles dentro del grupo: secretario, guionista, presentador...</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Sesión 4: Grabación y edición del podcast. Envío de las 3 preguntas clave al docente.</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Sesión 5: Gala de escucha: audición de los podcast y realización del cuestionario de manera individual.</span></li>\n</ul>\n</li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\"><strong>Productos</strong>:</span>\n<ul>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Infografía interactiva: Cada alumno debe elaborar una infografía sobre un planeta asignado utilizando Canva. Debe incluir datos físicos, composición, posición en el sistema solar y, al menos, un elemento interactivo (enlaces a vídeos, etiquetas emergentes, audios...).</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Podcast planetario: En grupos de tres, se grabará un episodio de podcast de mínimo 1 minuto y máximo 5 minutos. El contenido debe ser divulgativo y original. Se entregará junto a tres preguntas de opción múltiple cuya respuesta se encuentre exclusivamente en el audio.</span></li>\n</ul>\n</li>\n<li><strong><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Herramientas tecnológicas y recursos:</span></strong><br />\n<ul>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Solar System Scope como fuente primaria de datos</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Canva para diseño gráfico</span></li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Herramientas de grabación como Audacity o aplicaciones de dispositivos móviles.</span></li>\n</ul>\n</li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435772830-hh6re4udo</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>1. Intención educativa</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. Intención educativa</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435772830-hh6re4udo</odePageId>
+      <odeBlockId>block-1778436889358-rqy5d4abo</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435772830-hh6re4udo</odePageId>
+          <odeBlockId>block-1778436889358-rqy5d4abo</odeBlockId>
+          <odeIdeviceId>idevice-1778436889356-w0oldz68r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El estudio del Sistema Solar en 4º de ESO permite al alumnado comprender la posición de la Tierra en el Universo y la singularidad de nuestro planeta. Al integrar herramientas digitales, se fomenta la alfabetización mediática y la capacidad de transformar datos científicos complejos en productos comunicativos accesibles.</p>
+<p><strong>Relación con los ODS y Retos del siglo XXI:</strong></p>
+<ul>
+<li>ODS 4 (Educación de Calidad): Fomento de competencias digitales y pensamiento crítico.</li>
+<li>ODS 9 (Industria, Innovación e Infraestructura): Fomento de la investigación científica y tecnológica.</li>
+<li>Retos del siglo XXI: Se trabaja la competencia en comunicación lingüística y la competencia digital, esenciales en un entorno de sobreinformación.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778436889356-w0oldz68r","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>El estudio del Sistema Solar en 4º de ESO permite al alumnado comprender la posición de la Tierra en el Universo y la singularidad de nuestro planeta. Al integrar herramientas digitales, se fomenta la alfabetización mediática y la capacidad de transformar datos científicos complejos en productos comunicativos accesibles.</p>\n<p><strong>Relación con los ODS y Retos del siglo XXI:</strong></p>\n<ul>\n<li>ODS 4 (Educación de Calidad): Fomento de competencias digitales y pensamiento crítico.</li>\n<li>ODS 9 (Industria, Innovación e Infraestructura): Fomento de la investigación científica y tecnológica.</li>\n<li>Retos del siglo XXI: Se trabaja la competencia en comunicación lingüística y la competencia digital, esenciales en un entorno de sobreinformación.</li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435783634-01mjmv7na</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>2. Elementos curriculares</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. Elementos curriculares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435783634-01mjmv7na</odePageId>
+      <odeBlockId>block-1778437016137-ninug48cj</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435783634-01mjmv7na</odePageId>
+          <odeBlockId>block-1778437016137-ninug48cj</odeBlockId>
+          <odeIdeviceId>idevice-1778437016136-msi18in2o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Competencias clave</strong></p>
+<ul>
+<li>Competencia en Ciencia, Tecnología, Ingeniería y Matemáticas (STEM)</li>
+<li>Competencia Digital (CD)</li>
+<li>Competencia en Comunicación Lingüística (CCL)</li>
+<li>Competencia Personal, Social y de Aprender a Aprender (CPSAA)</li>
+</ul>
+<p><strong>Competencias específicas</strong></p>
+<ul>
+<li>Competencia específica 1: Interpretar y transmitir información y datos científicos, argumentando sobre estos, utilizando diferentes formatos para analizar conceptos y procesos relacionados con la biología y la geología.</li>
+<li>Competencia específica 2: Localizar y utilizar fuentes de información fiable, identificando, seleccionando y analizando críticamente la información y los datos científicos para contrastar hipótesis y resolver problemas biológicos y geológicos.</li>
+<li>Competencia específica 5: Analizar los sistemas biológicos y geológicos a partir de las leyes de la física y la química, relacionándolos con los grandes hitos de la historia de la Tierra.</li>
+</ul>
+<p><strong>Criterios de evaluación</strong></p>
+<p>1.1. Analizar conceptos y procesos relacionados con la biología y la geología interpretando información y datos científicos en diferentes formatos (tablas, gráficos, modelos, diagramas, esquemas u otros).<br />1.2. Comunicar conceptos y procesos relacionados con la biología y la geología, utilizando lenguaje científico y herramientas digitales de manera adecuada, para explicar fenómenos naturales o argumentar sobre problemas actuales.<br />2.1. Resolver problemas o contrastar hipótesis mediante la localización, selección y análisis crítico de información y datos científicos procedentes de fuentes fiables.<br />5.1. Explicar el origen y la evolución de la Tierra y del sistema solar, relacionándolos con los grandes hitos de la historia geológica de la Tierra, utilizando las leyes de la física y la química de manera apropiada.</p>
+<p><strong>Saberes básicos</strong></p>
+<p>Bloque A. Las destrezas científicas</p>
+<ul>
+<li>BG.4.A.1. Metodologías de la investigación científica: Utilización de las metodologías propias de la ciencia para la resolución de interrogantes sobre el sistema solar.<br />BG.4.A.2. Búsqueda, selección y contraste de información y datos científicos: Selección crítica de fuentes fiables (como Solar System Scope) para obtener datos técnicos de los planetas.</li>
+<li><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">BG.4.A.3. Herramientas digitales y comunicación de resultados: Uso de plataformas de diseño (Canva) y edición de audio (podcasting) para transmitir el conocimiento científico de forma creativa.</span></li>
+</ul>
+<p><span style="font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);">Bloque E. La Tierra</span></p>
+<ul>
+<li>BG.4.E.1. El origen del sistema solar y de la Tierra. Características comparadas de los planetas y de otros cuerpos del sistema solar: Este es el saber central del proyecto, donde se analizan las particularidades físicas, químicas y orbitales de cada cuerpo celeste para la creación de la infografía y el podcast.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778437016136-msi18in2o","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p><strong>Competencias clave</strong></p>\n<ul>\n<li>Competencia en Ciencia, Tecnología, Ingeniería y Matemáticas (STEM)</li>\n<li>Competencia Digital (CD)</li>\n<li>Competencia en Comunicación Lingüística (CCL)</li>\n<li>Competencia Personal, Social y de Aprender a Aprender (CPSAA)</li>\n</ul>\n<p><strong>Competencias específicas</strong></p>\n<ul>\n<li>Competencia específica 1: Interpretar y transmitir información y datos científicos, argumentando sobre estos, utilizando diferentes formatos para analizar conceptos y procesos relacionados con la biología y la geología.</li>\n<li>Competencia específica 2: Localizar y utilizar fuentes de información fiable, identificando, seleccionando y analizando críticamente la información y los datos científicos para contrastar hipótesis y resolver problemas biológicos y geológicos.</li>\n<li>Competencia específica 5: Analizar los sistemas biológicos y geológicos a partir de las leyes de la física y la química, relacionándolos con los grandes hitos de la historia de la Tierra.</li>\n</ul>\n<p><strong>Criterios de evaluación</strong></p>\n<p>1.1. Analizar conceptos y procesos relacionados con la biología y la geología interpretando información y datos científicos en diferentes formatos (tablas, gráficos, modelos, diagramas, esquemas u otros).<br />1.2. Comunicar conceptos y procesos relacionados con la biología y la geología, utilizando lenguaje científico y herramientas digitales de manera adecuada, para explicar fenómenos naturales o argumentar sobre problemas actuales.<br />2.1. Resolver problemas o contrastar hipótesis mediante la localización, selección y análisis crítico de información y datos científicos procedentes de fuentes fiables.<br />5.1. Explicar el origen y la evolución de la Tierra y del sistema solar, relacionándolos con los grandes hitos de la historia geológica de la Tierra, utilizando las leyes de la física y la química de manera apropiada.</p>\n<p><strong>Saberes básicos</strong></p>\n<p>Bloque A. Las destrezas científicas</p>\n<ul>\n<li>BG.4.A.1. Metodologías de la investigación científica: Utilización de las metodologías propias de la ciencia para la resolución de interrogantes sobre el sistema solar.<br />BG.4.A.2. Búsqueda, selección y contraste de información y datos científicos: Selección crítica de fuentes fiables (como Solar System Scope) para obtener datos técnicos de los planetas.</li>\n<li><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">BG.4.A.3. Herramientas digitales y comunicación de resultados: Uso de plataformas de diseño (Canva) y edición de audio (podcasting) para transmitir el conocimiento científico de forma creativa.</span></li>\n</ul>\n<p><span style=\"font-family: var(--bs-body-font-family); font-size: var(--bs-body-font-size); text-align: var(--bs-body-text-align);\">Bloque E. La Tierra</span></p>\n<ul>\n<li>BG.4.E.1. El origen del sistema solar y de la Tierra. Características comparadas de los planetas y de otros cuerpos del sistema solar: Este es el saber central del proyecto, donde se analizan las particularidades físicas, químicas y orbitales de cada cuerpo celeste para la creación de la infografía y el podcast.</li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435797340-icisds2sf</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>3. Metodologías activas</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. Metodologías activas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435797340-icisds2sf</odePageId>
+      <odeBlockId>block-1778437556553-o6irup6l3</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435797340-icisds2sf</odePageId>
+          <odeBlockId>block-1778437556553-o6irup6l3</odeBlockId>
+          <odeIdeviceId>idevice-1778437556551-25mroi274</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se utilizará el Aprendizaje Basado en Proyectos (ABP) en combinación con el Aprendizaje Cooperativo. El proceso se centra en la creación de productos finales (infografía y podcast) que tienen una utilidad real en el aula (la sesión de escucha y evaluación mutua). Se fomenta la autonomía del alumnado mediante la técnica de "Instrucción entre pares" durante la sesión final de resolución del cuestionario.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778437556551-25mroi274","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Se utilizará el Aprendizaje Basado en Proyectos (ABP) en combinación con el Aprendizaje Cooperativo. El proceso se centra en la creación de productos finales (infografía y podcast) que tienen una utilidad real en el aula (la sesión de escucha y evaluación mutua). Se fomenta la autonomía del alumnado mediante la técnica de \"Instrucción entre pares\" durante la sesión final de resolución del cuestionario.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435821787-20kuazomx</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>4. Vinculación con los proyectos y programas del centro</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>4. Vinculación con los proyectos y programas del centro</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435821787-20kuazomx</odePageId>
+      <odeBlockId>block-1778437622287-3pkccfmuu</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435821787-20kuazomx</odePageId>
+          <odeBlockId>block-1778437622287-3pkccfmuu</odeBlockId>
+          <odeIdeviceId>idevice-1778437622285-e2nfs7c7h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <ul>
+<li><strong>PLEI</strong> (Plan de Lectura, Escritura e Investigación): Integrado mediante la búsqueda bibliográfica en Solar System Scope y la redacción del guion literario y técnico del podcast.</li>
+<li><strong>PDC</strong> (Plan Digital de Centro): Se cumple al utilizar herramientas de diseño y edición de audio avanzadas y el uso de un entorno virtual para la entrega.</li>
+<li><strong>PAD</strong> (Plan de Atención a la Diversidad): Siguiendo el DUA, se ofrecen múltiples formas de representación (visual en la infografía, auditiva en el podcast) para garantizar el acceso al aprendizaje de todo el alumnado.</li>
+</ul>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778437622285-e2nfs7c7h","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<ul>\n<li><strong>PLEI</strong> (Plan de Lectura, Escritura e Investigación): Integrado mediante la búsqueda bibliográfica en Solar System Scope y la redacción del guion literario y técnico del podcast.</li>\n<li><strong>PDC</strong> (Plan Digital de Centro): Se cumple al utilizar herramientas de diseño y edición de audio avanzadas y el uso de un entorno virtual para la entrega.</li>\n<li><strong>PAD</strong> (Plan de Atención a la Diversidad): Siguiendo el DUA, se ofrecen múltiples formas de representación (visual en la infografía, auditiva en el podcast) para garantizar el acceso al aprendizaje de todo el alumnado.</li>\n</ul>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435844244-cruyww6il</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>5. Actividades complementarias y extraescolares</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. Actividades complementarias y extraescolares</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435844244-cruyww6il</odePageId>
+      <odeBlockId>block-1778437746353-aasrnrx1g</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435844244-cruyww6il</odePageId>
+          <odeBlockId>block-1778437746353-aasrnrx1g</odeBlockId>
+          <odeIdeviceId>idevice-1778437746351-yve8b1ev1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se propone como actividad complementaria una visita organizada al Observatorio del Monte Deva, en Gijón.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1778437746351-yve8b1ev1","textInfoDurationInput":"","textInfoDurationTextInput":"Duration","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Grouping","textTextarea":"<p>Se propone como actividad complementaria una visita organizada al Observatorio del Monte Deva, en Gijón.</p>","textFeedbackInput":"Show Feedback","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-1778435856488-p9z506e55</odePageId>
+  <odeParentPageId>52df01ec-80e0-4cb6-aaac-2d1118eb4e01</odeParentPageId>
+  <pageName>6. Atribución y descarga</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. Atribución y descarga</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-1778435856488-p9z506e55</odePageId>
+      <odeBlockId>block-1778443611565-dvrvlly6m</odeBlockId>
+      <blockName>Download source file</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-1778435856488-p9z506e55</odePageId>
+          <odeBlockId>block-1778443611565-dvrvlly6m</odeBlockId>
+          <odeIdeviceId>idevice-1778443611559-0n87lxghi</odeIdeviceId>
+          <odeIdeviceTypeName>download-source-file</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-download-package-instructions"><table class="exe-table exe-package-info"><caption>Información general sobre este recurso educativo</caption>
+<tbody>
+<tr>
+<th>Título</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-title">Explorando el vecindario cósmico</span></td>
+</tr>
+<tr>
+<th>Descripción</th>
+<td><span>CDD-B2/SdA</span></td>
+</tr>
+<tr>
+<th>Autoría</th>
+<td><span>Eva Martínez</span></td>
+</tr>
+<tr>
+<th>Licencia</th>
+<td class="mceNonEditable exe-prop-locked"><span class="exe-prop-license"><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license" class="cc cc-by-sa"><span></span>Creative Commons BY-SA 4.0</a></span></td>
+</tr>
+</tbody>
+</table>
+<p style="text-align: center;">Este contenido fue creado con <a href="https://exelearning.net/">eXeLearning</a>, el editor libre y de fuente abierta diseñado para crear recursos educativos.</p></div><p class="exe-download-package-link"><a download="exe-package:elp-name" href="exe-package:elp" style="background-color:#669c35;color:#ffffff;">Descargar el archivo .elpx</a></p>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
